@@ -2,6 +2,8 @@
 
 BepInEx mod for the game Peripeteia. Accurate aiming down sights, controllable recoil, leaning and hip-fire shake.
 
+**Download:** [Gunplay Overhaul on ModDB](https://www.moddb.com/games/peripeteia/addons/gunplay-overhaul)
+
 See [README.txt](README.txt) for the full guide, settings and changelog.
 
 ## Install
